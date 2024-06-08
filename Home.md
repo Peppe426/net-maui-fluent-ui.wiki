@@ -14,7 +14,7 @@
    - Set up Android emulators and iOS simulators using Visual Studio's device managers.
 
 **Fluent UI**
-Fluent UI, formerly known as Office UI Fabric, is a design language developed by Microsoft. It offers a set of reusable, cross-platform components and styles that help developers create modern and intuitive user interfaces for web and desktop applications. Fluent UI emphasizes consistency, accessibility, and responsiveness, making it easy to build visually appealing and user-friendly experiences across different platforms and devices. With its flexible and customizable components, Fluent UI enables developers to achieve a cohesive look and feel while maintaining brand identity and adhering to design best practices.
+Fluent UI, is a design language developed by Microsoft. It offers a set of reusable, cross-platform components and styles that help developers create modern and intuitive user interfaces for web and desktop applications. Fluent UI emphasizes consistency, accessibility, and responsiveness, making it easy to build visually appealing and user-friendly experiences across different platforms and devices. With its flexible and customizable components, Fluent UI enables developers to achieve a cohesive look and feel while maintaining brand identity and adhering to design best practices.
 
 **Implementing Translations**
 - **Working with Resource Files for Localization**
